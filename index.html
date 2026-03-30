@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@mdi/font@7.2.96/css/materialdesignicons.min.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="mdi mdi-view-dashboard"></i>
+                <span>Dashboard</span>
+            </div>
+            <nav class="nav-links">
+                <ul>
+                    <li><i class="mdi mdi-home"></i>Home</li>
+                    <li><i class="mdi mdi-account-card-details"></i>Profile</li>
+                    <li><i class="mdi mdi-message-reply"></i>Messages</li>
+                    <li><i class="mdi mdi-history"></i>History</li>
+                    <li><i class="mdi mdi-file-tree"></i>Tasks</li>
+                    <li><i class="mdi mdi-account-group"></i>Communities</li>
+                </ul>
+                <ul class="nav-settings">
+                    <li><i class="mdi mdi-cog"></i>Settings</li>
+                    <li><i class="mdi mdi-help-box"></i>Support</li>
+                    <li><i class="mdi mdi-shield-check"></i>Privacy</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <header class="header">
+            <div class="header-top">
+                <div class="search-bar">
+                    <i class="mdi mdi-magnify"></i>
+                    <input type="text">
+                </div>
+                <div class="user-actions">
+                    <i class="mdi mdi-bell-ring-outline"></i>
+                    <div class="profile-pic-small"></div>
+                    <span class="user-name-bold">Morgan Oakley</span>
+                </div>
+            </div>
+            <div class="header-bottom">
+                <div class="user-welcome">
+                    <div class="profile-pic-large"></div>
+                    <div class="welcome-text">
+                        <span class="hi-there">Hi there,</span>
+                        <span class="user-handle">Morgan Oakley (@morgan)</span>
+                    </div>
+                </div>
+                <div class="action-buttons">
+                    <button>New</button>
+                    <button>Upload</button>
+                    <button>Share</button>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <section class="projects">
+                <h3>Your Projects</h3>
+                <div class="project-grid">
+                    <div class="card">
+                        <div class="card-content">
+                            <h4>Super Cool Project</h4>
+                            <p>Sed tempus ut lacus ut scelerisque. Suspendisse sollicitudin nibh erat, id facilisis felis accumsan nec.</p>
+                        </div>
+                        <div class="card-icons">
+                            <i class="mdi mdi-star-plus-outline"></i>
+                            <i class="mdi mdi-eye-plus-outline"></i>
+                            <i class="mdi mdi-source-fork"></i>
+                        </div>
+                    </div>
+                    <div class="card"><h4>Less Cool Project</h4><p>Nullam condimentum ipsum ut lectus vehicula consectetur...</p><div class="card-icons"><i class="mdi mdi-star-plus-outline"></i><i class="mdi mdi-eye-plus-outline"></i><i class="mdi mdi-source-fork"></i></div></div>
+                    <div class="card"><h4>Impossible App</h4><p>In hac habitasse platea dictumst. Vivamus dictum rutrum arcu...</p><div class="card-icons"><i class="mdi mdi-star-plus-outline"></i><i class="mdi mdi-eye-plus-outline"></i><i class="mdi mdi-source-fork"></i></div></div>
+                    <div class="card"><h4>Easy Peasy App</h4><p>Etiam cursus eros ac efficitur fringilla. Vestibulum dignissim...</p><div class="card-icons"><i class="mdi mdi-star-plus-outline"></i><i class="mdi mdi-eye-plus-outline"></i><i class="mdi mdi-source-fork"></i></div></div>
+                    <div class="card"><h4>Ad Blocker</h4><p>Quisque eget rutrum nisl. Nam augue justo, cursus vitae...</p><div class="card-icons"><i class="mdi mdi-star-plus-outline"></i><i class="mdi mdi-eye-plus-outline"></i><i class="mdi mdi-source-fork"></i></div></div>
+                    <div class="card"><h4>Money Maker</h4><p>Praesent convallis, libero quis congue elementum, nunc ante...</p><div class="card-icons"><i class="mdi mdi-star-plus-outline"></i><i class="mdi mdi-eye-plus-outline"></i><i class="mdi mdi-source-fork"></i></div></div>
+                </div>
+            </section>
+
+            <aside class="info-sidebar">
+                <div class="announcements">
+                    <h3>Announcements</h3>
+                    <div class="info-card">
+                        <div class="item"><h5>Site Maintenance</h5><p>Vestibulum condimentum tellus lacus...</p></div>
+                        <div class="item"><h5>Community Share Day</h5><p>Nam vel lectus tincidunt, rutrum nulla...</p></div>
+                        <div class="item"><h5>Updated Privacy Policy</h5><p>Phasellus efficitur nisi eget elit...</p></div>
+                    </div>
+                </div>
+                <div class="trending">
+                    <h3>Trending</h3>
+                    <div class="info-card">
+                        <div class="trend-item"><div class="avatar blue"></div><div><p class="handle">@tegan</p><p class="sub">World Peace Builder</p></div></div>
+                        <div class="trend-item"><div class="avatar yellow"></div><div><p class="handle">@morgan</p><p class="sub">Super Cool Project</p></div></div>
+                        <div class="trend-item"><div class="avatar black"></div><div><p class="handle">@kendall</p><p class="sub">Life Changing App</p></div></div>
+                    </div>
+                </div>
+            </aside>
+        </main>
+    </div>
+</body>
+</html>
